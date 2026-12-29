@@ -3,8 +3,11 @@
 # External dependencies for ansible-roles
 
 collections:
-  - name: ansible.posix
-    version: ">=1.4.0"
+  # From pinned GitHub tags, not Galaxy (compromised 2026-12-07, offline from 2026-12-26).
+  # List every dependency here too, or ansible-galaxy goes to Galaxy to find it.
+  - name: https://github.com/ansible-collections/ansible.posix.git
+    type: git
+    version: 2.2.2
 
 # roles:
 #   - src: https://github.com/some-org/some-role
